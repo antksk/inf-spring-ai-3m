@@ -9,5 +9,6 @@
 | [missing-idempotency](missing-idempotency/) | 결제 요청 재전송과 멱등성 키 |
 | [tx-external-call](tx-external-call/) | 외부 승인 대기와 데이터베이스 연결 |
 | [n-plus-one](n-plus-one/) | 주문 목록의 추가 조회와 페치 조인 |
+| [anemic-domain-model](anemic-domain-model/) | 취소 규칙의 누락과 공통 처리 |
 
 편 폴더로 이동해 그 폴더 README의 명령을 실행합니다.

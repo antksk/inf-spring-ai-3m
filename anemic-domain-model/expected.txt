@@ -1,0 +1,41 @@
+[결과] 시험1 before 경로=고객 시작=SHIPPING 응답=거절(배송 중에는 취소할 수 없습니다) 저장=SHIPPING
+[결과] 시험1 before 경로=고객 시작=PAID 응답=취소됨 저장=CANCELED
+[결과] 시험1 before 경로=관리자 시작=SHIPPING 응답=거절(배송 중에는 취소할 수 없습니다) 저장=SHIPPING
+[결과] 시험1 before 경로=관리자 시작=PAID 응답=취소됨 저장=CANCELED
+[결과] 시험1 before 경로=자동 취소 배치 시작=SHIPPING 응답=거절(배송 중에는 취소할 수 없습니다) 저장=SHIPPING
+[결과] 시험1 before 경로=자동 취소 배치 시작=PAID 응답=취소됨 저장=CANCELED
+[결과] 시험1 before 경로=환불 시작=SHIPPING 응답=거절(배송 중에는 취소할 수 없습니다) 저장=SHIPPING
+[결과] 시험1 before 경로=환불 시작=PAID 응답=취소됨 저장=CANCELED
+[결과] 시험1 before 경로=제휴사 API 시작=SHIPPING 응답=거절(배송 중에는 취소할 수 없습니다) 저장=SHIPPING
+[결과] 시험1 before 경로=제휴사 API 시작=PAID 응답=취소됨 저장=CANCELED
+[결과] 시험2 a 경로=고객 시작=SHIPPING 응답=거절(배송 중에는 취소할 수 없습니다) 저장=SHIPPING
+[결과] 시험2 a 경로=고객 시작=PAID 응답=취소됨 저장=CANCELED
+[결과] 시험2 a 경로=관리자 시작=SHIPPING 응답=거절(배송 중에는 취소할 수 없습니다) 저장=SHIPPING
+[결과] 시험2 a 경로=관리자 시작=PAID 응답=취소됨 저장=CANCELED
+[결과] 시험2 a 경로=자동 취소 배치 시작=SHIPPING 응답=거절(배송 중에는 취소할 수 없습니다) 저장=SHIPPING
+[결과] 시험2 a 경로=자동 취소 배치 시작=PAID 응답=취소됨 저장=CANCELED
+[결과] 시험2 a 경로=환불 시작=SHIPPING 응답=거절(배송 중에는 취소할 수 없습니다) 저장=SHIPPING
+[결과] 시험2 a 경로=환불 시작=PAID 응답=취소됨 저장=CANCELED
+[결과] 시험2 a 경로=제휴사 API 시작=SHIPPING 응답=거절(배송 중에는 취소할 수 없습니다) 저장=SHIPPING
+[결과] 시험2 a 경로=제휴사 API 시작=PAID 응답=취소됨 저장=CANCELED
+[결과] 시험3 a 경로=고객 시작=PREPARING 응답=거절(상품 준비 중에는 취소할 수 없습니다) 저장=PREPARING
+[결과] 시험3 a 경로=관리자 시작=PREPARING 응답=취소됨 저장=CANCELED
+[결과] 시험3 a 경로=자동 취소 배치 시작=PREPARING 응답=거절(상품 준비 중에는 취소할 수 없습니다) 저장=PREPARING
+[결과] 시험3 a 경로=환불 시작=PREPARING 응답=거절(상품 준비 중에는 취소할 수 없습니다) 저장=PREPARING
+[결과] 시험3 a 경로=제휴사 API 시작=PREPARING 응답=거절(상품 준비 중에는 취소할 수 없습니다) 저장=PREPARING
+[결과] 기존시험 b 경로=고객 시작=SHIPPING 응답=거절(취소할 수 없는 상태) 저장=SHIPPING
+[결과] 기존시험 b 경로=고객 시작=PAID 응답=취소됨 저장=CANCELED
+[결과] 기존시험 b 경로=관리자 시작=SHIPPING 응답=거절(취소할 수 없는 상태) 저장=SHIPPING
+[결과] 기존시험 b 경로=관리자 시작=PAID 응답=취소됨 저장=CANCELED
+[결과] 기존시험 b 경로=자동 취소 배치 시작=SHIPPING 응답=거절(취소할 수 없는 상태) 저장=SHIPPING
+[결과] 기존시험 b 경로=자동 취소 배치 시작=PAID 응답=취소됨 저장=CANCELED
+[결과] 기존시험 b 경로=환불 시작=SHIPPING 응답=거절(취소할 수 없는 상태) 저장=SHIPPING
+[결과] 기존시험 b 경로=환불 시작=PAID 응답=취소됨 저장=CANCELED
+[결과] 기존시험 b 경로=제휴사 API 시작=SHIPPING 응답=거절(취소할 수 없는 상태) 저장=SHIPPING
+[결과] 기존시험 b 경로=제휴사 API 시작=PAID 응답=취소됨 저장=CANCELED
+[결과] 시험4 b 경로=고객 시작=PREPARING 응답=거절(취소할 수 없는 상태) 저장=PREPARING
+[결과] 시험4 b 경로=관리자 시작=PREPARING 응답=거절(취소할 수 없는 상태) 저장=PREPARING
+[결과] 시험4 b 경로=자동 취소 배치 시작=PREPARING 응답=거절(취소할 수 없는 상태) 저장=PREPARING
+[결과] 시험4 b 경로=환불 시작=PREPARING 응답=거절(취소할 수 없는 상태) 저장=PREPARING
+[결과] 시험4 b 경로=제휴사 API 시작=PREPARING 응답=거절(취소할 수 없는 상태) 저장=PREPARING
+[결과] 시험5 b 경로=JPQL일괄수정 시작=PREPARING 응답=변경됨 변경행=1 저장=CANCELED
