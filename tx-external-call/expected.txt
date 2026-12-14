@@ -1,0 +1,4 @@
+[결과] 시험1 A/false 승인대기중사용연결=1
+[결과] 시험2 B/false 승인대기중사용연결=0
+[결과] 시험3 B/true 승인대기중사용연결=1
+[결과] 시험4 기본설정 인터셉터=true 시작로그=spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
