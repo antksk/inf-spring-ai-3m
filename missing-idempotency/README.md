@@ -1,14 +1,14 @@
 # 같은 결제 요청 다시 보내기
 
-가짜 결제사를 사용해 재전송할 때 승인과 저장이 몇 번 일어나는지 확인합니다. 실제 결제나 외부 호출은 없습니다. JDK 21~27과 Maven 3.6.3 이상이 필요합니다. 코드는 Java 21 기준으로 컴파일합니다.
+가짜 결제사를 사용해 재전송할 때 승인과 저장이 몇 번 일어나는지 확인합니다. 실제 결제나 외부 호출은 없습니다. JDK 26이 필요합니다(루트 README 참고).
 
-이 폴더에서 실행합니다.
+저장소 루트에서 실행합니다.
 
 ```sh
-mvn -q test | grep '^\[결과\]'
+./gradlew :missing-idempotency:test | grep -o '\[결과\].*'
 ```
 
-기록된 결과와 비교하려면 `mvn -q test | grep '^\[결과\]' | diff - expected.txt`를 실행합니다.
+기록된 결과와 비교하려면 `./gradlew :missing-idempotency:test | grep -o '\[결과\].*' | diff - missing-idempotency/expected.txt`를 실행합니다. 터미널에 `FAILURE`나 `BUILD FAILED`가 보이면 `diff`가 비어 있어도 시험은 실패입니다.
 
 시험은 실제 HTTP 요청을 보내며, 재전송할 때 첫 응답을 받고 버려 응답 유실을 흉내 냅니다. 승인 로그와 횟수, 저장된 결제 기록 수, HTTP 상태와 응답 거래 번호를 출력합니다.
 
