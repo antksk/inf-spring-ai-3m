@@ -1,0 +1,6 @@
+[결과] 시험1 A 승인로그=[Approval[orderId=1, amount=2400, txId=PG-0001]] 승인횟수=1 기록수=1 응답=[200/PG-0001]
+[결과] 시험2 A 승인로그=[Approval[orderId=1, amount=2400, txId=PG-0001], Approval[orderId=1, amount=2400, txId=PG-0002]] 승인횟수=2 기록수=2 응답=[200/PG-0001, 200/PG-0002]
+[결과] 시험1 B 승인로그=[Approval[orderId=1, amount=2400, txId=PG-0001]] 승인횟수=1 기록수=1 응답=[200/PG-0001]
+[결과] 시험3 B 승인로그=[Approval[orderId=1, amount=2400, txId=PG-0001]] 승인횟수=1 기록수=1 응답=[200/PG-0001, 200/PG-0001]
+[결과] 시험4 B 처리중승인횟수=0 409본문=PROCESSING 승인로그=[Approval[orderId=1, amount=2400, txId=PG-0001]] 승인횟수=1 기록수=1 응답=[200/PG-0001, 409/없음]
+[결과] 시험5 B 승인로그=[Approval[orderId=1, amount=2400, txId=PG-0001], Approval[orderId=1, amount=2400, txId=PG-0002]] 승인횟수=2 기록수=2 응답=[200/PG-0001, 200/PG-0002]
