@@ -1,0 +1,3 @@
+Architecture Violation [Priority: MEDIUM] - Rule '도메인은 인프라를 모른다' was violated (2 times):
+Method <shop.domain.Order.pay(shop.infra.PgClient)> calls method <shop.infra.PgClient.approve(int)> in (Order.java:7)
+Method <shop.domain.Order.pay(shop.infra.PgClient)> has parameter of type <shop.infra.PgClient> in (Order.java:0)
